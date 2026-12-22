@@ -1,0 +1,264 @@
+WEBVTT
+
+00:00.450 --> 00:04.420
+The most useful piece of technology
+at our developer event in Pune
+
+00:04.580 --> 00:05.375
+was a pen.
+
+00:06.125 --> 00:07.815
+Hello, I am Tejas Patil.
+
+00:08.015 --> 00:09.985
+I helped organise WoW Pune,
+
+00:10.095 --> 00:12.762
+and our registration desk
+lost its internet connection
+
+00:12.762 --> 00:15.742
+just as a queue was forming
+outside the auditorium.
+
+00:16.302 --> 00:19.552
+Now, if you are next in line,
+you’ve got only one question.
+
+00:19.762 --> 00:20.832
+Can I go in?
+
+00:21.452 --> 00:23.562
+We switched to a paper attendance sheet.
+
+00:23.832 --> 00:25.230
+The line kept moving.
+
+00:25.230 --> 00:27.422
+Later, we matched up entries by hand.
+
+00:27.782 --> 00:30.612
+It’s easy to say,
+“We’ll sort it out later.”
+
+00:30.687 --> 00:32.250
+But later is somebody’s job.
+
+00:33.040 --> 00:35.970
+That’s the kind of responsibility
+I want at Fam.
+
+00:36.290 --> 00:38.777
+Talk to the person who’s stuck,
+build a fix,
+
+00:38.777 --> 00:41.157
+and come back to find
+whether it worked or not.
+
+00:41.797 --> 00:44.777
+I am at ICEM Pune, class of 2028.
+
+00:44.957 --> 00:48.102
+I’m also a product development intern
+at XDE Studios.
+
+00:48.322 --> 00:50.812
+On Rydzee, a self-drive rental app,
+
+00:50.932 --> 00:54.252
+I built the sign-in flow in Flutter,
+connected it to the backend,
+
+00:54.422 --> 00:56.382
+and worked on payments and bookings.
+
+00:56.702 --> 00:59.752
+Here’s a word that gets surprisingly
+complicated in a rental app.
+
+00:59.932 --> 01:01.097
+That is “confirmed”.
+
+01:01.857 --> 01:04.357
+Imagine you have paid a token amount.
+
+01:04.387 --> 01:05.927
+Your booking is confirmed.
+
+01:05.927 --> 01:07.577
+You are ready to take the keys.
+
+01:07.577 --> 01:09.277
+But you could still owe money.
+
+01:09.857 --> 01:14.045
+Before requesting a pickup code,
+the app checks the latest booking details.
+
+01:14.045 --> 01:15.867
+What if the connection drops?
+
+01:16.677 --> 01:18.317
+I want two things to happen.
+
+01:18.427 --> 01:20.167
+Hold off on the pickup code.
+
+01:20.167 --> 01:23.217
+And don’t tell someone they owe money
+just because we couldn’t check.
+
+01:23.757 --> 01:25.999
+There’s a Flutter test for that first rule.
+
+01:26.219 --> 01:30.209
+When the check fails, how many requests
+for a pickup code should leave the phone?
+
+01:30.599 --> 01:31.249
+Zero.
+
+01:31.779 --> 01:33.869
+That’s what I love about product engineering.
+
+01:33.869 --> 01:36.529
+You can take a promise
+and write a test for it.
+
+01:37.569 --> 01:40.119
+Now imagine me in another queue.
+
+01:40.559 --> 01:42.749
+I am buying chai between classes.
+
+01:42.859 --> 01:44.839
+And my UPI payment is pending.
+
+01:44.839 --> 01:47.254
+I lean over the counter and ask,
+
+01:47.374 --> 01:49.414
+Bhaiya, payment aaya kya?
+Did the payment come through?
+
+01:49.894 --> 01:53.984
+At WoW Pune, we could let people in
+and sort things out later.
+
+01:53.984 --> 01:57.794
+With money, you can’t just show a tick
+to keep the line moving.
+
+01:58.354 --> 01:59.874
+That’s what draws me to Fam.
+
+01:59.954 --> 02:03.765
+You get to be part of someone’s
+first taste of financial independence.
+
+02:03.865 --> 02:08.880
+And sometimes that comes down to
+a few awkward seconds at a chai stall.
+
+02:09.750 --> 02:12.250
+I would give a few students
+a simulated payment
+
+02:12.250 --> 02:14.130
+and ask, “What would you do next?”
+
+02:14.250 --> 02:16.010
+Then comes the hard part for me.
+
+02:16.280 --> 02:17.295
+Staying quiet.
+
+02:18.335 --> 02:19.955
+Do they try to pay again?
+
+02:19.985 --> 02:22.415
+Or do they turn their phone around
+and show the seller?
+
+02:23.005 --> 02:25.036
+Maybe they understand “pending” perfectly.
+
+02:25.036 --> 02:27.701
+They just don’t know what to say
+to the person waiting.
+
+02:27.861 --> 02:29.721
+I would test two versions.
+
+02:29.811 --> 02:31.351
+One explains “pending”.
+
+02:31.501 --> 02:34.101
+The other adds what the seller
+can check on their side.
+
+02:34.251 --> 02:35.961
+I would compare repeat attempts
+
+02:35.961 --> 02:38.671
+and check if anyone mistook
+“pending” for “paid”.
+
+02:39.551 --> 02:42.496
+I built a little experiment
+for this application
+
+02:42.696 --> 02:44.366
+called Week in Rewind.
+
+02:44.786 --> 02:46.466
+You can play it on my site.
+
+02:46.566 --> 02:48.546
+It shows three fictional payments,
+
+02:48.726 --> 02:51.486
+hides the amounts,
+and asks you to guess the total.
+
+02:52.006 --> 02:54.326
+My favourite option is to skip the guess.
+
+02:54.576 --> 02:57.056
+If you just want to know
+where your money went,
+
+02:57.056 --> 02:59.676
+why should you have to pass a quiz?
+
+03:00.696 --> 03:02.961
+I’ve been the volunteer behind the desk.
+
+03:02.986 --> 03:05.236
+Most days, I’m the student
+on the other side.
+
+03:05.336 --> 03:07.866
+And I can build the software
+that sits between them.
+
+03:08.306 --> 03:09.696
+I am Tejas Patil.
+
+03:09.926 --> 03:12.271
+I would love to join Fam
+as a product engineer,
+
+03:12.271 --> 03:13.686
+on site in Bengaluru.
+
+03:14.086 --> 03:15.056
+If we meet,
+
+03:15.476 --> 03:18.283
+tell me one problem you keep
+hearing about from users.
+
+03:19.123 --> 03:20.195
+I’ll bring a pen.
